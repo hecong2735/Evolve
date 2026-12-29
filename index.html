@@ -3,7 +3,7 @@
 <head>
     <title>进化 - Evolve</title>
     <meta http-equiv="Content-type" content="text/html;charset=utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <link rel="icon" href="evolved-light.ico" type="images/x-icon" media="(prefers-color-scheme:dark)">
     <link rel="icon" href="evolved.ico" type="images/x-icon" media="(prefers-color-scheme:light)">
     <link rel="icon" href="evolved.ico" type="images/x-icon" media="(prefers-color-scheme:no-preference)">
@@ -11,6 +11,7 @@
     <link rel="stylesheet" href="lib/buefy.min.0.9.22.css">
     <link rel="stylesheet" type="text/css" href="lib/weather-icons.min.css">
     <link rel="stylesheet" type="text/css" href="evolve/evolve.css?r=20220810">
+    <link rel="stylesheet" href="mobile.css">
     <script src="lib/jquery.min.js"></script>
     <script src="lib/vue.min.js"></script>
     <script src="lib/buefy.min.js"></script>
@@ -29,12 +30,8 @@
     <script src="https://unpkg.com/chart.js@3.8.2/dist/chart.min.js" crossorigin="anonymous"></script>
 -->
     <script src="lib/lz-string.min.js"></script>
-    
-<!--客服 开始-->
-<link rel="stylesheet" href="//g8hh.com/static/css/kf.css" type="text/css" media="screen" charset="utf-8">
-<script src="//www.g8hh.com/static/js/kf-evolve.js"></script>
-<!-- 客服 结束 -->
     <script src="evolve/main.js?r=20240116" type="module"></script>
+    <script src="mobile.js" type="module"></script>
 </head>
 <body>
 <!--          <script src="zh/core.js"></script> -->
@@ -69,25 +66,5 @@
         }
     </style>
     <div class="loading"><div class="lds-dual-ring"></div></div>
-
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CPC46V71CB"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'G-CPC46V71CB');
-    </script>
-<!--站长统计-->
-   <div style="display: none"><script>
-var _hmt = _hmt || [];
-(function() {
-  var hm = document.createElement("script");
-  hm.src = "https://hm.baidu.com/hm.js?f237591d5976f87ca2e06b38c3658d9c";
-  var s = document.getElementsByTagName("script")[0]; 
-  s.parentNode.insertBefore(hm, s);
-})();
-</script>
-
-    </div>
 </body>
 </html>
